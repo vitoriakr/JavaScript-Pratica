@@ -1,0 +1,28 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container {
+    text-align: center;
+    padding: 60px 40px;
+    border: 1px solid #2a2a2a;
+    background: linear-gradient(135deg, #f0e040, transparent 40%);
+    
+}
+
+#titulo {
+    font-family: 'Syne', sans-serif;
+    font-size: 3.5rem;
+    font-weight: 800;
+    color: #f0e040;
+}
